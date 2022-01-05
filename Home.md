@@ -13,4 +13,4 @@ JSONを使って同じソースを共有する感じで作るのでパーサは�
 
 締め切りは今年いっぱいで、アドベントカレンダーあたりにまとめて発表する感じにしたいと思います。
 
-[https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjV9b6Lzpn1AhUZA4gKHSwqCMgQFnoECAIQAQ&url=https%3A%2F%2Ftsukuba.repo.nii.ac.jp%2Frecord%2F2000792%2Ffiles%2FDA09736.pdf&usg=AOvVaw1s54KMPC0jdZz-hWAQ-lrV](aa)
+[オープンソースソフトウェアにおける貢献者獲得 要因の研究](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjV9b6Lzpn1AhUZA4gKHSwqCMgQFnoECAIQAQ&url=https%3A%2F%2Ftsukuba.repo.nii.ac.jp%2Frecord%2F2000792%2Ffiles%2FDA09736.pdf&usg=AOvVaw1s54KMPC0jdZz-hWAQ-lrV)
