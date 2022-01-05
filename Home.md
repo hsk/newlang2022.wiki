@@ -16,7 +16,7 @@ JSONを使って同じソースを共有する感じで作るのでパーサは�
 
 オープンソースソフトウェアにおける貢献者獲得 要因の研究
 
-https://tsukuba.repo.nii.ac.jp/record/files/DA09736.pdf
+https://tsukuba.repo.nii.ac.jp/record/2000792/files/DA09736.pdf
 
 
 
