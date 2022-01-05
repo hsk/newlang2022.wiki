@@ -12,3 +12,5 @@ C言語で書いて移植性を高め高速化をしてみたいかなと思い�
 JSONを使って同じソースを共有する感じで作るのでパーサは不要ですが、ASTをJSONから代数的データ型にバインドしてどうのということをしてみても良いかと思います。
 
 締め切りは今年いっぱいで、アドベントカレンダーあたりにまとめて発表する感じにしたいと思います。
+
+[https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjV9b6Lzpn1AhUZA4gKHSwqCMgQFnoECAIQAQ&url=https%3A%2F%2Ftsukuba.repo.nii.ac.jp%2Frecord%2F2000792%2Ffiles%2FDA09736.pdf&usg=AOvVaw1s54KMPC0jdZz-hWAQ-lrV](aa)
